@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C200A37D-6E19-4EC6-A09E-A3FDA8790804}|Project1\\Project1.vcxproj|C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C200A37D-6E19-4EC6-A09E-A3FDA8790804}|Project1\\Project1.vcxproj|solutionrelative:Project1\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C200A37D-6E19-4EC6-A09E-A3FDA8790804}|Project1\\Project1.vcxproj|C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\SECRET.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C200A37D-6E19-4EC6-A09E-A3FDA8790804}|Project1\\Project1.vcxproj|solutionrelative:Project1\\SECRET.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\Main.cpp",
+              "RelativeDocumentMoniker": "Project1\\Main.cpp",
+              "ToolTip": "C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\Main.cpp",
+              "RelativeToolTip": "Project1\\Main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-23T20:01:53.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SECRET.h",
+              "DocumentMoniker": "C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\SECRET.h",
+              "RelativeDocumentMoniker": "Project1\\SECRET.h",
+              "ToolTip": "C:\\Users\\Sanyi\\Desktop\\XDDDDDDDDDDDX\\Project1\\Project1\\SECRET.h",
+              "RelativeToolTip": "Project1\\SECRET.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-23T19:53:01.858Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
